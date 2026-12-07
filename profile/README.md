@@ -4,7 +4,7 @@
 
   <p align="center">
     <a href="edapdigital.com.tr" target="_blank">
-      <img src="https://img.shields.io/badge/Web_Sitemiz-edapdigital.vercel.app-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+      <img src="https://img.shields.io/badge/Web_Sitemiz-edapdigital.com.tr-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
     </a>
     <a href="https://edapdigital.itch.io/" target="_blank">
       <img src="https://img.shields.io/badge/itch.io-Oyunlar%C4%B1m%C4%B1z-fa5c5c?style=for-the-badge&logo=itch.io&logoColor=white" alt="itch.io" />
