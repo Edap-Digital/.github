@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=220&section=header&text=Edap%20Digital&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Web%20%E2%80%A2%20Mobil%20%E2%80%A2%20Oyun%20Geli%C5%9Ftirme%20St%C3%BCdyosu&descAlignY=62&descSize=18" width="100%" alt="Edap Digital Banner" />
 
   <p align="center">
-    <a href="https://edapdigital.vercel.app/" target="_blank">
+    <a href="edapdigital.com.tr" target="_blank">
       <img src="https://img.shields.io/badge/Web_Sitemiz-edapdigital.vercel.app-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
     </a>
     <a href="https://edapdigital.itch.io/" target="_blank">
@@ -55,13 +55,7 @@
 
 ---
 
-### Öne Çıkan Projelerimiz
 
-* **[Proje 1 Adı](https://github.com/ORGANIZASYON_ADINIZ/PROJE_1)** — *Projenin kısa açıklaması (Örn: Erişilebilirlik odaklı akıllı şehir mobil uygulaması).*
-* **[Proje 2 Adı](https://github.com/ORGANIZASYON_ADINIZ/PROJE_2)** — *Projenin kısa açıklaması (Örn: Modern web arayüzü ve yönetim paneli).*
-* **[Proje 3 Adı](https://github.com/ORGANIZASYON_ADINIZ/PROJE_3)** — *Projenin kısa açıklaması (Örn: Bağımsız 2D/3D oyun projesi).*
-
----
 
 <div align="center">
   <sub>Edap Digital tarafından geliştirildi • Açık kaynak katkılara ve iş birliklerine açığız.</sub>
